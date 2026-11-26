@@ -399,7 +399,7 @@
       if (manifest && Array.isArray(manifest)) {
         filesToLoad = manifest;
       } else {
-        filesToLoad = ['1-15.json', '16-30.json', '31-45.json', '46-60.json', '61-72.json', '83-91.json'];
+        filesToLoad = ['1-15.json', '16-30.json', '31-45.json', '46-60.json', '61-72.json', '83-91.json', '92-127.json'];
       }
 
       const results = await Promise.all(filesToLoad.map(file => fetchJsonFile(file)));
